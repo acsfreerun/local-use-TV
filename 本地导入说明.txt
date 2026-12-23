@@ -1,0 +1,15 @@
+在logo处填上自己的图片地址
+在lives处填上直播地址
+这两处没有可不填，即可使用
+
+★订阅链接★
+假设，文件夹名称：tv（若更换名称，自行更换链接地址）（若更换名称，自行更换链接地址）
+解压到根目录，则订阅链接如下：
+
+
+TVbox、影视仓、NewBox订阅链接：
+clan://localhost/tv/easytv.json
+
+
+fongmi系影视壳（OK影视、鱼壳、默影视）订阅链接：
+file://tv/easytv.json
