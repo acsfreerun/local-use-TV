@@ -31,21 +31,6 @@
             "api": "csp_LocalFile"
         },
         {
-            "key": "小霸王本地",
-            "name": "🎮红白机 | 游戏(推荐默壳)",
-            "type": 3,
-            "api": "csp_AppXBW",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "changeable": 0,
-            "style": {
-                "type": "rect",
-                "ratio": 0.75
-            },
-            "timeout": 60
-        },
-        {
             "key": "玩偶",
             "name": "布偶 | 4K",
             "type": 3,
