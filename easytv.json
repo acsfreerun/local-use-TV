@@ -813,55 +813,6 @@
             "api": "csp_AnimeGiri"
         },
         {
-            "key": "荐片",
-            "name": "荐片 | 磁力",
-            "api": "csp_JianPian",
-            "type": 3,
-            "ext": {
-                "site": [
-                    "https://www.zxfmj.com"
-                ]
-            }
-        },
-        {
-            "key": "New6v",
-            "name": "新6V | 磁力",
-            "type": 3,
-            "api": "csp_New6v",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://www.xb6v.com"
-        },
-        {
-            "key": "美剧迷",
-            "name": "美剧痴 | 磁力",
-            "type": 3,
-            "api": "csp_MeijuMi",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "迅雷吧",
-            "name": "疾雷吧 | 磁力",
-            "type": 3,
-            "api": "csp_Xunlei8",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://xunlei8.me"
-        },
-        {
-            "key": "电影港",
-            "name": "影埠 | 磁力",
-            "type": 3,
-            "api": "csp_DianYingG",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
             "key": "夸克网盘",
             "name": "夸父 | 网盘",
             "type": 3,
