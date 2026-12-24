@@ -581,35 +581,6 @@
             "filterable": 1
         },
         {
-            "key": "腾讯视频",
-            "name": "📺️企鹅 | 官方",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/腾讯.js"
-        },
-        {
-            "key": "爱奇艺视频",
-            "name": "🥝猕猴桃 | 官方",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/爱奇艺.js"
-        },
-        {
-            "key": "优酷视频",
-            "name": "📺️优裤 | 官方",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/优酷.js"
-        },
-        {
-            "key": "芒果视频",
-            "name": "🥭芒果 | 官方",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/芒果.js"
-        },
-        
-        {
             "key": "八戒影视",
             "name": "天蓬 | 影视",
             "type": 3,
@@ -841,71 +812,6 @@
             "name": "千度 | 云盘",
             "type": 3,
             "api": "csp_PanBaidu",
-            "searchable": 0,
-            "filterable": 0,
-            "changeable": 0,
-            "style": {
-                "type": "list",
-                "ratio": 1.433
-            }
-        },
-        {
-            "key": "迅雷云盘",
-            "name": "疾雷 | 云盘",
-            "type": 3,
-            "api": "csp_PanXunlei",
-            "searchable": 0,
-            "filterable": 0,
-            "changeable": 0,
-            "style": {
-                "type": "list",
-                "ratio": 1.433
-            }
-        },
-        {
-            "key": "阿里云盘",
-            "name": "阿里 | 云盘",
-            "type": 3,
-            "api": "csp_PanAli",
-            "searchable": 0,
-            "filterable": 0,
-            "changeable": 0,
-            "style": {
-                "type": "list",
-                "ratio": 1.433
-            }
-        },
-        {
-            "key": "光鸭网盘",
-            "name": "光羽 | 云盘",
-            "type": 3,
-            "api": "csp_PanGuangya",
-            "searchable": 0,
-            "filterable": 0,
-            "changeable": 0,
-            "style": {
-                "type": "list",
-                "ratio": 1.433
-            }
-        },
-        {
-            "key": "天翼云盘",
-            "name": "天翅 | 云盘",
-            "type": 3,
-            "api": "csp_PanTianyi",
-            "searchable": 0,
-            "filterable": 0,
-            "changeable": 0,
-            "style": {
-                "type": "list",
-                "ratio": 1.433
-            }
-        },
-        {
-            "key": "123云盘",
-            "name": "壹贰叁 | 云盘",
-            "type": 3,
-            "api": "csp_Pan123",
             "searchable": 0,
             "filterable": 0,
             "changeable": 0,
