@@ -723,6 +723,16 @@
             "genre": "shortdrama"
         },
         {
+            "key": "红果",
+            "name": "红果 | 短剧",
+            "type": 3,
+            "api": "./py/红果.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "genre": "shortdrama"
+        },
+        {
             "key": "看剧",
             "name": "观剧 | 影视",
             "type": 3,
@@ -963,6 +973,16 @@
             "style": {
                 "type": "list"
             }
+        },
+        {
+            "key": "NBA录播",
+            "name": "NBA | 录播",
+            "type": 3,
+            "api": "./js/NBA录播.js",
+            "searchable": 1,
+            "quickSearch": 0,
+            "filterable": 0,
+            "changeable": 0
         },
         {
             "key": "央视PY",
