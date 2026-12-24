@@ -50,6 +50,28 @@
             "timeout": 60
         },
         {
+            "key": "次元城",
+            "name": "次元城 | 动漫",
+            "type": 3,
+            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/acsfreerun/local-use-TV/main/js/CYC.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "NBA录播",
+            "name": "NBA | 录播",
+            "type": 3,
+            "api": "./js/NBA录播.js",
+            "searchable": 1,
+            "quickSearch": 0,
+            "filterable": 0,
+            "changeable": 0
+        },
+
+        {
             "key": "快映",
             "name": "速映 | 4K",
             "type": 3,
@@ -372,17 +394,6 @@
             "changeable": 1,
             "playable": 1,
             "ext": "http://cmsyun2.qijiyun.vip/api.php/app/"
-        },
-        {
-            "key": "次元城",
-            "name": "次元城 | 动漫",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/acsfreerun/local-use-TV/main/js/CYC.js",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "changeable": 1,
-            "playable": 1
         },
         {
             "key": "韩圈",
@@ -879,16 +890,6 @@
             "style": {
                 "type": "list"
             }
-        },
-        {
-            "key": "NBA录播",
-            "name": "NBA | 录播",
-            "type": 3,
-            "api": "./js/NBA录播.js",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "changeable": 0
         },
         {
             "key": "央视PY",
