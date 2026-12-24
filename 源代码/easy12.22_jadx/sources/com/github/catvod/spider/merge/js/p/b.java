@@ -1,0 +1,51 @@
+            package com.github.catvod.spider.merge.js.p;
+            
+            /* JADX INFO: loaded from: classes.dex */
+            public abstract class b {
+                public static final String[] a = {"applet", "caption", "html", "marquee", "object", "select", "table", "td", "template", "th"};
+                public static final String[] b = {"annotation-xml", "mi", "mn", "mo", "ms", "mtext"};
+                public static final String[] c = {"desc", "foreignobject", "title"};
+                public static final String[] d = {"ol", "ul"};
+                public static final String[] e = {"button"};
+                public static final String[] f = {"html", "table", "template"};
+                public static final String[] g = {"optgroup", "option"};
+                public static final String[] h = {"dd", "dt", "li", "optgroup", "option", "p", "rb", "rp", "rt", "rtc"};
+                public static final String[] i = {"caption", "colgroup", "dd", "dt", "li", "optgroup", "option", "p", "rb", "rp", "rt", "rtc", "tbody", "td", "tfoot", "th", "thead", "tr"};
+                public static final String[] j = {"address", "applet", "area", "article", "aside", "base", "basefont", "bgsound", "blockquote", "body", "br", "button", "caption", "center", "col", "colgroup", "dd", "details", "dir", "div", "dl", "dt", "embed", "fieldset", "figcaption", "figure", "footer", "form", "frame", "frameset", "h1", "h2", "h3", "h4", "h5", "h6", "head", "header", "hgroup", "hr", "html", "iframe", "img", "input", "keygen", "li", "link", "listing", "main", "marquee", "menu", "meta", "nav", "noembed", "noframes", "noscript", "object", "ol", "p", "param", "plaintext", "pre", "script", "search", "section", "select", "source", "style", "summary", "table", "tbody", "td", "template", "textarea", "tfoot", "th", "thead", "title", "tr", "track", "ul", "wbr", "xmp"};
+                public static final String[] k = {"base", "basefont", "bgsound", "command", "link"};
+                public static final String[] l = {"noframes", "style"};
+                public static final String[] m = {"body", "br", "html"};
+                public static final String[] n = {"body", "br", "html"};
+                public static final String[] o = {"body", "br", "head", "html"};
+                public static final String[] p = {"base", "basefont", "bgsound", "command", "link", "meta", "noframes", "script", "style", "template", "title"};
+                public static final String[] q = {"address", "article", "aside", "blockquote", "center", "details", "dir", "div", "dl", "fieldset", "figcaption", "figure", "footer", "header", "hgroup", "menu", "nav", "ol", "p", "section", "summary", "ul"};
+                public static final String[] r = {"h1", "h2", "h3", "h4", "h5", "h6"};
+                public static final String[] s = {"address", "div", "p"};
+                public static final String[] t = {"dd", "dt"};
+                public static final String[] u = {"applet", "marquee", "object"};
+                public static final String[] v = {"param", "source", "track"};
+                public static final String[] w = {"caption", "col", "colgroup", "frame", "head", "tbody", "td", "tfoot", "th", "thead", "tr"};
+                public static final String[] x = {"address", "article", "aside", "blockquote", "button", "center", "details", "dir", "div", "dl", "fieldset", "figcaption", "figure", "footer", "header", "hgroup", "listing", "menu", "nav", "ol", "pre", "section", "summary", "ul"};
+                public static final String[] y = {"body", "dd", "dt", "html", "li", "optgroup", "option", "p", "rb", "rp", "rt", "rtc", "tbody", "td", "tfoot", "th", "thead", "tr"};
+                public static final String[] z = {"a", "b", "big", "code", "em", "font", "i", "nobr", "s", "small", "strike", "strong", "tt", "u"};
+                public static final String[] A = {"tbody", "tfoot", "thead"};
+                public static final String[] B = {"td", "th", "tr"};
+                public static final String[] C = {"script", "style", "template"};
+                public static final String[] D = {"td", "th"};
+                public static final String[] E = {"body", "caption", "col", "colgroup", "html"};
+                public static final String[] F = {"table", "tbody", "tfoot", "thead", "tr"};
+                public static final String[] G = {"caption", "col", "colgroup", "tbody", "td", "tfoot", "th", "thead", "tr"};
+                public static final String[] H = {"body", "caption", "col", "colgroup", "html", "tbody", "td", "tfoot", "th", "thead", "tr"};
+                public static final String[] I = {"table", "tbody", "tfoot", "thead", "tr"};
+                public static final String[] J = {"caption", "col", "colgroup", "tbody", "tfoot", "thead"};
+                public static final String[] K = {"body", "caption", "col", "colgroup", "html", "td", "th", "tr"};
+                public static final String[] L = {"caption", "col", "colgroup", "tbody", "tfoot", "thead", "tr"};
+                public static final String[] M = {"body", "caption", "col", "colgroup", "html", "td", "th"};
+                public static final String[] N = {"input", "keygen", "textarea"};
+                public static final String[] O = {"caption", "table", "tbody", "td", "tfoot", "th", "thead", "tr"};
+                public static final String[] P = {"tbody", "tfoot", "thead"};
+                public static final String[] Q = {"body", "col", "colgroup", "html", "tbody", "td", "tfoot", "th", "thead", "tr"};
+                public static final String[] R = {"base", "basefont", "bgsound", "link", "meta", "noframes", "script", "style", "template", "title"};
+                public static final String[] S = {"caption", "colgroup", "tbody", "tfoot", "thead"};
+                public static final String[] T = {"b", "big", "blockquote", "body", "br", "center", "code", "dd", "div", "dl", "dt", "em", "embed", "h1", "h2", "h3", "h4", "h5", "h6", "head", "hr", "i", "img", "li", "listing", "menu", "meta", "nobr", "ol", "p", "pre", "ruby", "s", "small", "span", "strike", "strong", "sub", "sup", "table", "tt", "u", "ul", "var"};
+            }

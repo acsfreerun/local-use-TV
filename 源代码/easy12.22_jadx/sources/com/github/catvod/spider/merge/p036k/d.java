@@ -1,0 +1,37 @@
+            package com.github.catvod.spider.merge.p036k;
+
+            import android.text.TextUtils;
+            import java.util.HashMap;
+            import java.util.List;
+            import java.util.Map;
+            
+            /* JADX INFO: loaded from: classes.dex */
+            public final class d {
+                private final int a;
+                private final String b;
+                private final Map<String, List<String>> c;
+
+                public d() {
+                    this.a = 500;
+                    this.b = "";
+                    this.c = new HashMap();
+                }
+
+                public d(int i, String str, Map<String, List<String>> map) {
+                    this.a = i;
+                    this.b = str;
+                    this.c = map;
+                }
+
+                public final String a() {
+                    return TextUtils.isEmpty(this.b) ? "" : this.b;
+                }
+
+                public final int b() {
+                    return this.a;
+                }
+
+                public final Map<String, List<String>> c() {
+                    return this.c;
+                }
+            }
