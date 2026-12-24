@@ -1,7 +1,7 @@
 {
     "spider": "./easy12.22.jar;md5;65595ad82b08ccd88b5b520535e4bb19",
     "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
-    "logo": "https://pic2.ziyuan.wang/user/Easy/2026/12/easy-logo-loop_a38b8491c1767.gif",
+    "logo": "https://img.icons8.com/fluency/256/tv.png",
     "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
     "sites": [
         {
