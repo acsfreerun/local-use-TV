@@ -801,18 +801,6 @@
             "filterable": 0
         },
         {
-            "key": "稀饭动漫",
-            "name": "稀饭 | 动漫",
-            "type": 3,
-            "api": "csp_AnimeXifan"
-        },
-        {
-            "key": "吉里动漫",
-            "name": "吉里 | 动漫",
-            "type": 3,
-            "api": "csp_AnimeGiri"
-        },
-        {
             "key": "夸克网盘",
             "name": "夸父 | 网盘",
             "type": 3,
@@ -977,42 +965,6 @@
             }
         },
         {
-            "key": "呦呦DJ",
-            "name": "鹿鸣 | DJ",
-            "type": 3,
-            "api": "csp_Djuu",
-            "searchable": 1,
-            "quickSearch": 0,
-            "changeable": 0,
-            "style": {
-                "type": "list"
-            }
-        },
-        {
-            "key": "蜻蜓FM",
-            "name": "红蜻 | FM",
-            "type": 3,
-            "api": "csp_QingtingFM",
-            "searchable": 0,
-            "quickSearch": 0,
-            "changeable": 0,
-            "style": {
-                "type": "list"
-            }
-        },
-        {
-            "key": "戏曲多多",
-            "name": "梨园 | 戏曲",
-            "type": 3,
-            "api": "csp_AppLY",
-            "searchable": 0,
-            "quickSearch": 0,
-            "changeable": 0,
-            "style": {
-                "type": "list"
-            }
-        },
-        {
             "key": "央视PY",
             "name": "央视 | 栏目",
             "type": 3,
@@ -1022,17 +974,6 @@
             "quickSearch": 1,
             "filterable": 1,
             "playerType": 2
-        },
-        {
-            "key": "汽车之家",
-            "name": "车之家 | 视频",
-            "type": 3,
-            "api": "csp_AppCarHome",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "changeable": 0,
-            "timeout": 60
         }
     ],
     "lives": [
