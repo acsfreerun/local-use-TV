@@ -64,7 +64,7 @@
             "key": "NBA录播",
             "name": "NBA | 录播",
             "type": 3,
-            "api": "./js/NBA录播.js",
+            "api": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/acsfreerun/my-IPTV-source-txt/refs/heads/main/NBA%E5%BD%95%E6%92%AD.js",
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
