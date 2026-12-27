@@ -4,25 +4,18 @@
     "logo": "https://img.icons8.com/fluency/256/tv.png",
     "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
     "sites": [
+       
         {
             "key": "次元城",
             "name": "次元城 | 动漫",
             "type": 3,
-            "api": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/acsfreerun/local-use-TV/refs/heads/main/py/CYC.py",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "genre": "shortdrama"
+            "api": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/acsfreerun/local-use-TV/refs/heads/main/py/CYC.py"
         },
         {
             "key": "NBA录播",
             "name": "NBA | 录播",
             "type": 3,
-            "api": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/acsfreerun/local-use-TV/refs/heads/main/py/NBA%E5%BD%95%E6%92%AD.py",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "genre": "shortdrama"
+            "api": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/acsfreerun/local-use-TV/refs/heads/main/py/NBA%E5%BD%95%E6%92%AD.py"
         },
         {
             "key": "红果",
