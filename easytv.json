@@ -1,5 +1,5 @@
 {
-    "spider": "./easy12.22.jar;md5;65595ad82b08ccd88b5b520535e4bb19",
+    "spider": "",
     "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
     "logo": "https://img.icons8.com/fluency/256/tv.png",
     "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
@@ -8,7 +8,7 @@
             "key": "次元城",
             "name": "次元城 | 动漫",
             "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/acsfreerun/local-use-TV/main/js/CYC.js",
+            "api": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/acsfreerun/local-use-TV/main/js/CYC.js",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
@@ -29,7 +29,7 @@
             "key": "红果",
             "name": "红果 | 短剧",
             "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/acsfreerun/local-use-TV/main/py/%E7%BA%A2%E6%9E%9C.py",
+            "api": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/acsfreerun/local-use-TV/main/py/%E7%BA%A2%E6%9E%9C.py",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
@@ -37,30 +37,7 @@
         }
     ],
     "lives": [
-        {
-            "name": "Easy央广",
-            "type": 0,
-            "url": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/api/tv.png",
-            "timeout": 10,
-            "changeable": 1,
-            "playerType": 2
-        },
-        {
-            "name": "央广",
-            "type": 0,
-            "url": "http://129.204.52.87:1800",
-            "timeout": 10,
-            "changeable": 1,
-            "playerType": 2
-        },
-        {
-            "name": "央广-聚合",
-            "type": 0,
-            "url": "http://45.192.97.170:5211/801210",
-            "timeout": 10,
-            "changeable": 1,
-            "playerType": 2
-        }
+        
     ],
     "parses": [
         {
