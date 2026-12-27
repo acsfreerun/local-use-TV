@@ -9,13 +9,13 @@
             "key": "次元城",
             "name": "次元城 | 动漫",
             "type": 3,
-            "api": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/acsfreerun/local-use-TV/refs/heads/main/py/CYC.py"
+            "api": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/acsfreerun/local-use-TV/refs/heads/main/js/CYC.js"
         },
         {
             "key": "NBA录播",
             "name": "NBA | 录播",
             "type": 3,
-            "api": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/acsfreerun/local-use-TV/refs/heads/main/py/NBA%E5%BD%95%E6%92%AD.py"
+            "api": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/acsfreerun/local-use-TV/refs/heads/main/js/NBA%E5%BD%95%E6%92%AD.js"
         },
         {
             "key": "红果",
